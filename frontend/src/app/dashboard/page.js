@@ -1,5 +1,6 @@
 import DashboardSummary from "./dashboardSummary";
 import RecentStockMovements from "@/component/dashboard/RecentStockMovements";
+import QuickActions from "@/component/dashboard/QuickActions";
 
 function DashboardPage() {
   const movements = [
@@ -30,6 +31,7 @@ function DashboardPage() {
     <div>
       <DashboardSummary />
       <RecentStockMovements movements={movements} />
+      <QuickActions />
     </div>
   );
 }
